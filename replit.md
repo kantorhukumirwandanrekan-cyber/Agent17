@@ -58,7 +58,9 @@ Portal resmi sistem e-Muscab Online untuk MUSCAB II DPC PERADI SAI Medan, 25 Jul
 
 ## User preferences
 
-- Footer wajib: "Dikembangkan oleh Irwan, S.H. berkolaborasi dengan Replit © 2026" — TIDAK BOLEH diubah
+- Footer wajib (2 baris, TIDAK BOLEH diubah):
+  "Dikembangkan oleh Irwan, S.H. berkolaborasi dengan Replit © 2026"
+  "Hak Cipta dan Hak Kekayaan Intelektual dilindungi Undang-Undang"
 - Deploy target: Linode VPS (bukan Replit Deployments)
 - File uploads: multer local disk — bukan cloud storage
 

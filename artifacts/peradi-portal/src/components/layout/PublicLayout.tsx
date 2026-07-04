@@ -26,9 +26,11 @@ export default function PublicLayout({ currentTab, setTab, children }: PublicLay
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row items-center justify-between py-4">
             <div className="flex items-center gap-4 mb-4 md:mb-0 cursor-pointer" onClick={() => setTab('/')}>
-              <div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center font-bold text-primary text-xl">
-                P
-              </div>
+              <img
+                src="/logo-peradi.png"
+                alt="PERADI SAI Logo"
+                className="h-12 w-auto object-contain"
+              />
               <div>
                 <h1 className="text-xl font-bold font-serif text-accent">MUSCAB II PERADI SAI</h1>
                 <p className="text-sm opacity-90">DPC Medan, 25 Juli 2026</p>
@@ -75,8 +77,9 @@ export default function PublicLayout({ currentTab, setTab, children }: PublicLay
           <p className="text-sm opacity-80 max-w-2xl mx-auto mb-6">
             Menyelenggarakan Musyawarah Cabang II Tahun 2026 yang bermartabat, profesional, dan berintegritas untuk kemajuan organisasi advokat di Kota Medan.
           </p>
-          <div className="text-sm opacity-70 border-t border-primary-foreground/20 pt-6">
-            Dikembangkan oleh Irwan, S.H. berkolaborasi dengan Replit © 2026
+          <div className="text-sm opacity-70 border-t border-primary-foreground/20 pt-6 space-y-1">
+            <p>Dikembangkan oleh Irwan, S.H. berkolaborasi dengan Replit © 2026</p>
+            <p>Hak Cipta dan Hak Kekayaan Intelektual dilindungi Undang-Undang</p>
           </div>
         </div>
       </footer>
