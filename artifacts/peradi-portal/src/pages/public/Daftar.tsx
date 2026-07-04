@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import {
   Form,
   FormControl,
-  FormDescription,
   FormField,
   FormItem,
   FormLabel,
@@ -194,7 +193,7 @@ export default function Daftar({ setTab }: { setTab: (tab: string) => void }) {
                 
                 <div className="grid grid-cols-1 gap-6">
                   <div className="space-y-2">
-                    <FormLabel>Foto Selfie Terkini</FormLabel>
+                    <label className="text-sm font-medium leading-none">Foto Selfie Terkini</label>
                     <Input 
                       type="file" 
                       accept="image/*"
@@ -203,7 +202,7 @@ export default function Daftar({ setTab }: { setTab: (tab: string) => void }) {
                   </div>
                   
                   <div className="space-y-2">
-                    <FormLabel>Scan / Foto KTA PERADI</FormLabel>
+                    <label className="text-sm font-medium leading-none">Scan / Foto KTA PERADI</label>
                     <Input 
                       type="file" 
                       accept="image/*,.pdf"
@@ -212,15 +211,15 @@ export default function Daftar({ setTab }: { setTab: (tab: string) => void }) {
                   </div>
                   
                   <div className="space-y-2">
-                    <FormLabel>Bukti Pembayaran Registrasi</FormLabel>
+                    <label className="text-sm font-medium leading-none">Bukti Pembayaran Registrasi</label>
                     <Input 
                       type="file" 
                       accept="image/*,.pdf"
                       onChange={(e) => handleFileChange(e, "buktiBayar")}
                     />
-                    <FormDescription>
+                    <p className="text-sm text-muted-foreground">
                       Transfer ke Rekening Bank Mandiri 123-456-7890 a.n Panitia Muscab II
-                    </FormDescription>
+                    </p>
                   </div>
                 </div>
               </div>
