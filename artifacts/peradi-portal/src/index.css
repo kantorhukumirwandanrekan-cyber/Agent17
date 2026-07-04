@@ -209,3 +209,13 @@
   background-color: #16a34a;
   animation: live-pulse 1.5s ease-in-out infinite;
 }
+
+.live-dot-lg {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #16a34a;
+  animation: live-pulse 1.5s ease-in-out infinite;
+}
