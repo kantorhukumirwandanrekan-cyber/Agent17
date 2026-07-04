@@ -50,7 +50,7 @@ export default function PublicLayout({ currentTab, setTab, children }: PublicLay
                     key={item.path}
                     onClick={() => setTab(item.path)}
                     className={`
-                      relative flex items-center gap-1 px-2.5 py-1 rounded text-xs font-medium border transition-all duration-200
+                      relative flex items-center gap-1.5 px-2.5 py-1 rounded text-xs font-medium border transition-all duration-200
                       ${isActive
                         ? "bg-accent text-primary border-accent shadow-sm"
                         : "bg-white/10 text-primary-foreground border-white/20 hover:bg-white/20 hover:border-white/40"
@@ -59,10 +59,7 @@ export default function PublicLayout({ currentTab, setTab, children }: PublicLay
                     `}
                   >
                     {item.live && (
-                      <span className="flex h-2 w-2 shrink-0">
-                        <span className="animate-ping absolute inline-flex h-2 w-2 rounded-full bg-red-400 opacity-75" />
-                        <span className="relative inline-flex rounded-full h-2 w-2 bg-red-500" />
-                      </span>
+                      <span className="live-badge">LIVE</span>
                     )}
                     {item.label}
                   </button>
@@ -75,36 +72,46 @@ export default function PublicLayout({ currentTab, setTab, children }: PublicLay
       </header>
 
       {/* Tagline banner */}
-      <div className="bg-gradient-to-r from-primary/5 via-accent/10 to-primary/5 border-b border-accent/20 py-3 px-4 text-center">
-        <p className="tagline-font text-primary/85 text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
-          "Menyelenggarakan Musyawarah Cabang II Tahun 2026 yang bermartabat, profesional,
-          dan berintegritas untuk kemajuan organisasi advokat di Kota Medan"
-        </p>
+      <div className="bg-primary py-4 px-4 text-center border-b-2 border-accent/40">
+        <div className="flex items-center justify-center gap-3 max-w-3xl mx-auto">
+          <span className="hidden sm:block h-px flex-1 bg-accent/30" />
+          <p className="font-serif italic text-accent/90 text-sm md:text-base leading-relaxed">
+            Menyelenggarakan Musyawarah Cabang II Tahun 2026 yang bermartabat, profesional,
+            dan berintegritas untuk kemajuan organisasi advokat di Kota Medan
+          </p>
+          <span className="hidden sm:block h-px flex-1 bg-accent/30" />
+        </div>
       </div>
 
       <main className="flex-1 flex flex-col">
         {children}
       </main>
 
-      <footer className="bg-primary text-primary-foreground py-8 border-t-4 border-accent">
-        <div className="container mx-auto px-4 text-center space-y-1">
-          <p className="text-sm opacity-75">Dewan Pimpinan Cabang</p>
-          <p className="text-sm opacity-75">Perhimpunan Advokat Indonesia | Suara Advokat Indonesia</p>
-          <p className="text-sm font-semibold text-accent">Medan</p>
+      <footer className="bg-primary text-primary-foreground pt-10 pb-6 border-t-4 border-accent">
+        <div className="container mx-auto px-4 text-center">
 
-          <div className="border-t border-white/10 pt-5 mt-4 space-y-1.5">
+          {/* Logo larger in footer */}
+          <div className="flex justify-center mb-5">
+            <img
+              src="/logo-peradi-icon.png"
+              alt="PERADI SAI"
+              className="h-20 w-20 object-contain opacity-90"
+            />
+          </div>
+
+          <div className="space-y-1.5 border-t border-white/10 pt-5">
             <p className="font-bold text-accent text-base tracking-wide">Sistem eMuscab 2026</p>
             <p className="text-sm opacity-75">
               Dikembangkan oleh <strong className="text-white">Irwan, S.H.</strong> berkolaborasi dengan{" "}
               <strong className="text-white">Replit</strong> © 2026
             </p>
-            <p className="text-sm opacity-60">Hak Cipta dan Hak Kekayaan Intelektual dilindungi Undang-Undang</p>
+            <p className="text-sm opacity-55">Hak Cipta dan Hak Kekayaan Intelektual dilindungi Undang-Undang</p>
           </div>
 
-          <div className="pt-5 mt-2 border-t border-white/10">
+          <div className="mt-6 pt-4 border-t border-white/10">
             <button
               onClick={() => window.location.href = '/admin'}
-              className="text-xs text-white/40 hover:text-accent transition-colors underline underline-offset-2"
+              className="px-4 py-1.5 rounded border border-accent/40 text-accent text-xs hover:bg-accent hover:text-primary transition-all"
             >
               Login Admin
             </button>

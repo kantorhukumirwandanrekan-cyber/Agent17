@@ -170,7 +170,42 @@
   animation: nav-blink 1.4s ease-in-out infinite;
 }
 
-.tagline-font {
-  font-family: 'Cormorant Garamond', 'Palatino Linotype', Georgia, serif;
-  font-style: italic;
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background-color: #16a34a;
+  color: #fff;
+  line-height: 1.4;
+}
+
+/* Stats section live pulse */
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.live-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #16a34a;
+  text-transform: uppercase;
+}
+
+.live-dot::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #16a34a;
+  animation: live-pulse 1.5s ease-in-out infinite;
 }

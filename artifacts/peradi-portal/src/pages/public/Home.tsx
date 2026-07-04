@@ -90,7 +90,10 @@ export default function Home({ setTab }: { setTab: (tab: string) => void }) {
       {/* Stats Section */}
       <section className="py-20 container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold font-serif text-primary mb-4">Statistik Pendaftaran</h2>
+          <div className="flex items-center justify-center gap-3 mb-3">
+            <h2 className="text-3xl font-bold font-serif text-primary">Statistik Pendaftaran</h2>
+            <span className="live-dot">Live</span>
+          </div>
           <p className="text-muted-foreground max-w-2xl mx-auto">Update langsung partisipasi anggota DPC PERADI SAI Medan untuk mensukseskan MUSCAB II.</p>
         </div>
         
